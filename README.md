@@ -1,10 +1,10 @@
 # 今日の癒し猫 🐱
 
-![今日の猫](https://cdn2.thecatapi.com/images/cgr.jpg)
+![今日の猫](https://cdn2.thecatapi.com/images/538.gif)
 
 **画像情報:**
-- サイズ: 432 x 650
-- 最終更新: 2026-11-28 06:20
+- サイズ: 499 x 374
+- 最終更新: 2026-11-29 05:39
 
 ---
 
